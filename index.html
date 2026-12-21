@@ -80,7 +80,6 @@ select{border:1px solid var(--line);background:var(--card);color:var(--ink);bord
 footer{color:var(--muted);font-size:.83rem;margin-top:28px;border-top:1px solid var(--line);padding-top:16px;line-height:1.7}
 footer a{color:var(--brand);font-weight:700;text-decoration:none}
 @media (min-width:640px){h1{font-size:2.1rem}.hero-in{padding-bottom:72px}.stat b{font-size:1.7rem}}
-@media (max-width:480px){.tag.src{display:none}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 </head>
@@ -88,7 +87,7 @@ footer a{color:var(--brand);font-weight:700;text-decoration:none}
 <header class="hero"><div class="hero-in">
   <div class="brand"><span class="mark"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#127a52" stroke-width="3.5" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span>널스브릿지</div>
   <h1>12/21(월) 방문간호 구인 현황</h1>
-  <p class="sub"><span class="live"></span>12월 21일 (월) 오후 01:17 업데이트 · 출처: 널스링크 28건</p>
+  <p class="sub"><span class="live"></span>12월 21일 (월) 오후 02:50 업데이트</p>
 </div></header>
 <main class="wrap">
   <div class="stats">
@@ -142,7 +141,7 @@ function render(){
   document.getElementById("count").innerHTML="<b>"+rows.length+"건</b>"+(rows.length!==DATA.length?" / 전체 "+DATA.length+"건":"");
   // 제목 앞의 [기관명] 은 위 줄에 따로 보여 주므로 뺀다.
   const tt=(x)=>{const p="["+x.o+"]";return(x.t.startsWith(p)?x.t.slice(p.length):x.t).trim()};
-  document.getElementById("list").innerHTML=rows.length?rows.map(x=>'<a class="card" href="'+h(x.u)+'" target="_blank" rel="noopener"><div class="org">'+(x.n?'<span class="badge">NEW</span>':'')+h(x.o)+'</div><div class="t">'+h(tt(x))+'</div>'+dday(x.d)+'<div class="tags"><span class="tag loc">📍 '+h(x.a||x.r)+'</span>'+(x.j?'<span class="tag">'+h(x.j)+'</span>':'')+(x.c?'<span class="tag">'+h(x.c)+'</span>':'')+(x.d?'<span class="tag">'+md(x.d)+' 마감</span>':'')+'<span class="tag src">'+h(x.s)+'</span></div></a>').join(""):'<p class="empty">조건에 맞는 공고가 없습니다.</p>';
+  document.getElementById("list").innerHTML=rows.length?rows.map(x=>'<a class="card" href="'+h(x.u)+'" target="_blank" rel="noopener"><div class="org">'+(x.n?'<span class="badge">NEW</span>':'')+h(x.o)+'</div><div class="t">'+h(tt(x))+'</div>'+dday(x.d)+'<div class="tags"><span class="tag loc">📍 '+h(x.a||x.r)+'</span>'+(x.j?'<span class="tag">'+h(x.j)+'</span>':'')+(x.c?'<span class="tag">'+h(x.c)+'</span>':'')+(x.d?'<span class="tag">'+md(x.d)+' 마감</span>':'')+'</div></a>').join(""):'<p class="empty">조건에 맞는 공고가 없습니다.</p>';
 }
 chips("f-r","r","지역");chips("f-j","j","근무형태");chips("f-c","c","경력");
 document.getElementById("q").addEventListener("input",e=>{state.q=e.target.value;render()});
