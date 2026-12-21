@@ -2,47 +2,106 @@
 <html lang="ko">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>12/21(월) 방문간호 구인 현황</title>
 <meta name="description" content="방문간호사·방문간호조무사 구인 공고를 매일 아침 모아 지역·근무형태·경력으로 찾아볼 수 있게 정리했습니다.">
+<meta name="theme-color" content="#127a52">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="널스브릿지">
+<meta property="og:locale" content="ko_KR">
 <meta property="og:title" content="12/21(월) 방문간호 구인 현황">
-<meta property="og:description" content="전체 27건 · 매일 오전 10시 업데이트 · 널스브릿지">
+<meta property="og:description" content="전체 27건 · 오늘 신규 25건 · 매일 오전 10시 업데이트 · 널스브릿지">
+<meta property="og:url" content="https://grey-ywkim.github.io/nursebridge-jobs/">
+<meta property="og:image" content="https://grey-ywkim.github.io/nursebridge-jobs/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="널스브릿지 방문간호 구인 현황 — 매일 오전 10시 업데이트">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://grey-ywkim.github.io/nursebridge-jobs/og.png">
 <meta name="robots" content="noindex">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23127a52'/%3E%3Cpath d='M16 9v14M9 16h14' stroke='%23fff' stroke-width='3.5' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <style>
-:root{--bg:#f6f7f5;--card:#fff;--ink:#17201b;--muted:#5d6a63;--line:#e3e8e4;--brand:#127a52;--brand-soft:#e5f3ec;--new:#d9480f}
-@media (prefers-color-scheme:dark){:root{--bg:#111613;--card:#1a211d;--ink:#e8efe9;--muted:#9aa8a0;--line:#2a332e;--brand:#3fbf86;--brand-soft:#1d3329;--new:#ff8a4c}}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 -apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Pretendard","Noto Sans KR",sans-serif}
-.wrap{max-width:860px;margin:0 auto;padding:20px 16px 48px}
-h1{font-size:1.35rem;margin:0 0 4px;letter-spacing:-.02em}.sub{color:var(--muted);font-size:.88rem;margin:0 0 14px}
-.notice{background:var(--brand-soft);border-radius:12px;padding:10px 12px;font-size:.86rem;margin-bottom:14px}
-.bar{padding:8px 0 10px;border-bottom:1px solid var(--line);margin-bottom:12px}
-input[type=search]{width:100%;padding:11px 12px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);font-size:16px}
-.row{display:flex;gap:6px;overflow-x:auto;padding-top:8px;scrollbar-width:none}.row::-webkit-scrollbar{display:none}
-.chip{flex:0 0 auto;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:6px 12px;font-size:.85rem;cursor:pointer;white-space:nowrap}
-.chip[aria-pressed=true]{background:var(--brand);border-color:var(--brand);color:#fff}
-.meta{display:flex;justify-content:space-between;align-items:center;color:var(--muted);font-size:.85rem;margin:6px 0 10px}
-select{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:8px;padding:5px 8px;font-size:.85rem}
-.card{display:block;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px;margin-bottom:8px;color:inherit;text-decoration:none}
-.card:hover{border-color:var(--brand)}.t{font-weight:700;margin:2px 0 6px;word-break:keep-all}
-.tags{display:flex;flex-wrap:wrap;gap:4px 8px;color:var(--muted);font-size:.83rem}.new{color:var(--new);font-weight:800;margin-right:4px}
-.dl{color:var(--brand);font-weight:600}
-.pin{margin:0 0 14px}.pin-h{font-weight:800;margin:0 0 6px;color:var(--brand)}
-.pin-card{border:2px solid var(--brand);background:var(--brand-soft)}
-.join{display:block;background:#FEE500;color:#191919;border-radius:14px;padding:12px 14px;margin:0 0 14px;text-decoration:none}
-.join-t{display:block;font-weight:800}.join-s{display:block;font-size:.84rem;opacity:.8;margin-top:2px}.empty{text-align:center;color:var(--muted);padding:40px 0}
-footer{color:var(--muted);font-size:.83rem;margin-top:24px;border-top:1px solid var(--line);padding-top:14px}footer a{color:var(--brand)}
+:root{--bg:#f4f6f4;--card:#fff;--ink:#121a16;--ink2:#36423b;--muted:#6b7871;--line:#e2e8e4;--brand:#127a52;--brand-ink:#0c5c3d;--brand-soft:#e7f4ed;--new:#e8590c;--new-soft:#fff1e8;--urgent:#d6336c;--urgent-soft:#fdecf2;--shadow:0 1px 2px rgba(16,24,20,.04),0 4px 14px rgba(16,24,20,.05)}
+@media (prefers-color-scheme:dark){:root{--bg:#0d1210;--card:#161d19;--ink:#e9f0eb;--ink2:#c3cec7;--muted:#8f9d95;--line:#26302b;--brand:#3fbf86;--brand-ink:#6fd8a7;--brand-soft:#17302a;--new:#ff9255;--new-soft:#3a2418;--urgent:#ff7aa5;--urgent-soft:#3a1b26;--shadow:none}}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 "Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;letter-spacing:-.01em;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.hero{background:radial-gradient(700px 360px at 100% 0,#1f9a68 0,rgba(31,154,104,0) 70%),linear-gradient(135deg,#127a52,#0c4d35);color:#fff}
+.hero-in{max-width:860px;margin:0 auto;padding:22px 18px 64px}
+.brand{display:flex;align-items:center;gap:8px;font-weight:700;font-size:.95rem;opacity:.95}
+.mark{width:26px;height:26px;border-radius:8px;background:#fff;display:grid;place-items:center}
+h1{font-size:1.75rem;line-height:1.25;margin:22px 0 6px;letter-spacing:-.035em;font-weight:800;word-break:keep-all}
+.sub{margin:0;font-size:.88rem;color:rgba(255,255,255,.78)}
+.live{display:inline-block;width:7px;height:7px;border-radius:50%;background:#7dffbf;box-shadow:0 0 0 4px rgba(125,255,191,.22);margin-right:7px;vertical-align:1px}
+.wrap{max-width:860px;margin:-44px auto 0;padding:0 14px 56px;position:relative}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:16px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:12px 14px;box-shadow:var(--shadow)}
+.stat b{display:block;font-size:1.45rem;line-height:1.2;font-weight:800;letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+.stat span{font-size:.78rem;color:var(--muted)}
+.stat.s-new b{color:var(--new)}.stat.s-dl b{color:var(--urgent)}
+.sec-h{display:flex;align-items:center;gap:6px;font-weight:800;font-size:1rem;margin:22px 2px 10px;letter-spacing:-.02em}
+.card{display:block;position:relative;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 16px 13px;margin-bottom:8px;text-decoration:none;box-shadow:var(--shadow);transition:border-color .15s,transform .15s,box-shadow .15s}
+@media (hover:hover){.card:hover{border-color:var(--brand);transform:translateY(-1px)}}
+.card:active{transform:scale(.995)}
+.org{display:flex;align-items:center;gap:6px;font-size:.8rem;color:var(--muted);font-weight:600;margin-bottom:3px}
+.t{font-weight:700;font-size:1rem;line-height:1.45;margin:0 0 9px;word-break:keep-all;color:var(--ink);padding-right:58px}
+.tags{display:flex;flex-wrap:wrap;gap:5px}
+.tag{font-size:.78rem;line-height:1;padding:6px 9px;border-radius:8px;background:var(--bg);color:var(--ink2);font-weight:600;white-space:nowrap}
+.tag.loc{background:var(--brand-soft);color:var(--brand-ink)}
+.tag.src{background:none;color:var(--muted);font-weight:500;padding-left:2px}
+.badge{font-size:.68rem;font-weight:800;letter-spacing:.02em;padding:3px 6px;border-radius:6px;background:var(--new-soft);color:var(--new)}
+.dday{position:absolute;top:14px;right:14px;font-size:.78rem;font-weight:800;padding:5px 8px;border-radius:8px;background:var(--bg);color:var(--muted);font-variant-numeric:tabular-nums}
+.dday.soon{background:var(--urgent-soft);color:var(--urgent)}
+.pin-card{border:1.5px solid var(--brand);background:linear-gradient(180deg,var(--brand-soft),var(--card) 85%)}
+.pin-card .t{padding-right:0}
+.pay{background:var(--brand)!important;color:#fff!important}
+.join{display:flex;align-items:center;gap:12px;background:#FEE500;color:#191919;border-radius:16px;padding:14px 16px;margin:12px 0 4px;text-decoration:none;box-shadow:var(--shadow)}
+.join-i{flex:0 0 40px;height:40px;border-radius:12px;background:#191919;display:grid;place-items:center}
+.join-b{flex:1;min-width:0}.join-t{display:block;font-weight:800}.join-s{display:block;font-size:.82rem;opacity:.75;margin-top:1px}
+.join-a{font-size:1.2rem;font-weight:800;opacity:.6}
+.notice{display:flex;gap:8px;background:var(--card);border:1px dashed var(--line);border-radius:12px;padding:10px 12px;font-size:.83rem;color:var(--ink2);margin-bottom:10px}
+.bar{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);margin:0 -14px;padding:10px 14px 8px;border-bottom:1px solid transparent}
+.bar.stuck{border-bottom-color:var(--line)}
+.search{position:relative}
+.search svg{position:absolute;left:13px;top:50%;transform:translateY(-50%);color:var(--muted)}
+input[type=search]{width:100%;padding:12px 12px 12px 40px;border:1px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink);font:inherit;font-size:16px;outline:none;-webkit-appearance:none}
+input[type=search]:focus{border-color:var(--brand);box-shadow:0 0 0 3px color-mix(in srgb,var(--brand) 18%,transparent)}
+.row{display:flex;gap:6px;overflow-x:auto;padding-top:8px;scrollbar-width:none;-webkit-mask-image:linear-gradient(90deg,#000 92%,transparent)}.row::-webkit-scrollbar{display:none}
+.chip{flex:0 0 auto;border:1px solid var(--line);background:var(--card);color:var(--ink2);border-radius:999px;padding:7px 13px;font:inherit;font-size:.83rem;font-weight:600;cursor:pointer;white-space:nowrap;transition:background .12s,border-color .12s}
+.chip small{color:var(--muted);font-weight:500;margin-left:3px;font-size:.92em}
+.chip[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+.chip[aria-pressed=true] small{color:inherit;opacity:.7}
+.meta{display:flex;justify-content:space-between;align-items:center;color:var(--muted);font-size:.85rem;margin:8px 2px 10px}
+#count b{color:var(--ink)}
+select{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:10px;padding:7px 10px;font:inherit;font-size:.83rem;font-weight:600}
+.empty{text-align:center;color:var(--muted);padding:48px 0}
+footer{color:var(--muted);font-size:.83rem;margin-top:28px;border-top:1px solid var(--line);padding-top:16px;line-height:1.7}
+footer a{color:var(--brand);font-weight:700;text-decoration:none}
+@media (min-width:640px){h1{font-size:2.1rem}.hero-in{padding-bottom:72px}.stat b{font-size:1.7rem}}
+@media (max-width:480px){.tag.src{display:none}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 </head>
 <body>
-<div class="wrap">
+<header class="hero"><div class="hero-in">
+  <div class="brand"><span class="mark"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#127a52" stroke-width="3.5" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span>널스브릿지</div>
   <h1>12/21(월) 방문간호 구인 현황</h1>
-  <p class="sub">12월 21일 (월) 오전 10:00 업데이트 · 출처: 널스링크 28건</p>
-  <section class="pin" aria-label="웰케어스테이션 채용"><p class="pin-h">⭐ 웰케어스테이션 채용</p><a class="card pin-card" href="https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=54843881" target="_blank" rel="noopener"><div class="t">웰케어스테이션 방문간호사 모집 (6~10명)</div><div class="tags"><span>📍 서울 강남구 (2호선 삼성역 500m)</span><span>프리랜서</span><span>간호사 2년↑ · 간호조무사 3년↑</span><span><b>건당 40,000원</b></span><span><span class="dl">채용 시까지</span></span></div></a></section>
-  <a class="join" href="https://open.kakao.com/o/prrqmwHi" target="_blank" rel="noopener" data-where="top"><span class="join-t">💬 널스브릿지 카톡방에서 매일 받아보기</span><span class="join-s">방문간호 구인 현황과 교육·창업 정보를 매일 아침 보내 드려요</span></a>
-  <p class="pin-h">📋 방문간호 구인 모음</p>
-  <div class="notice"><b>아래 모음은 웰케어스테이션이 직접 채용하는 공고가 아닙니다.</b> 근무 조건과 마감일은 각 공고 원문에서 꼭 확인해 주세요.</div>
-  <div class="bar">
-    <input type="search" id="q" placeholder="기관명·지역·제목 검색" aria-label="검색">
+  <p class="sub"><span class="live"></span>12월 21일 (월) 오후 01:17 업데이트 · 출처: 널스링크 28건</p>
+</div></header>
+<main class="wrap">
+  <div class="stats">
+    <div class="stat"><b>27</b><span>전체 공고</span></div>
+    <div class="stat s-new"><b>25</b><span>오늘 신규</span></div>
+    <div class="stat s-dl"><b id="soon">–</b><span>7일 내 마감</span></div>
+  </div>
+  <section aria-label="웰케어스테이션 채용"><h2 class="sec-h">⭐ 웰케어스테이션 채용</h2><a class="card pin-card" href="https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=54843881" target="_blank" rel="noopener"><div class="org">(주)웰케어스테이션</div><div class="t">웰케어스테이션 방문간호사 모집 (6~10명)</div><div class="tags"><span class="tag pay">💰 건당 40,000원</span><span class="tag loc">📍 서울 강남구 (2호선 삼성역 500m)</span><span class="tag">프리랜서</span><span class="tag">간호사 2년↑ · 간호조무사 3년↑</span><span class="tag">채용 시까지</span></div></a></section>
+  <a class="join" href="https://open.kakao.com/o/prrqmwHi" target="_blank" rel="noopener" data-where="top"><span class="join-i"><svg width="22" height="22" viewBox="0 0 24 24" fill="#FEE500"><path d="M12 3C6.5 3 2 6.6 2 11c0 2.8 1.9 5.3 4.7 6.7l-.9 3.4c-.1.3.3.6.6.4l4-2.7c.5.1 1 .1 1.6.1 5.5 0 10-3.6 10-8S17.5 3 12 3z"/></svg></span><span class="join-b"><span class="join-t">널스브릿지 카톡방에서 매일 받아보기</span><span class="join-s">방문간호 구인 현황과 교육·창업 정보를 매일 아침 보내 드려요</span></span><span class="join-a">›</span></a>
+  <h2 class="sec-h">📋 방문간호 구인 모음</h2>
+  <div class="notice"><span>ℹ️</span><span><b>아래 모음은 웰케어스테이션이 직접 채용하는 공고가 아닙니다.</b> 근무 조건과 마감일은 각 공고 원문에서 꼭 확인해 주세요.</span></div>
+  <div class="bar" id="bar">
+    <div class="search"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input type="search" id="q" placeholder="기관명·지역·제목 검색" aria-label="검색"></div>
     <div class="row" id="f-r" aria-label="지역"></div>
     <div class="row" id="f-j" aria-label="근무형태"></div>
     <div class="row" id="f-c" aria-label="경력"></div>
@@ -51,35 +110,44 @@ footer{color:var(--muted);font-size:.83rem;margin-top:24px;border-top:1px solid 
     <select id="sort" aria-label="정렬"><option value="new">신규 먼저</option><option value="deadline">마감 임박순</option><option value="region">지역순</option></select>
   </div>
   <div id="list"></div>
-  <a class="join" href="https://open.kakao.com/o/prrqmwHi" target="_blank" rel="noopener" data-where="bottom"><span class="join-t">💬 널스브릿지 카톡방에서 매일 받아보기</span><span class="join-s">방문간호 구인 현황과 교육·창업 정보를 매일 아침 보내 드려요</span></a>
+  <a class="join" href="https://open.kakao.com/o/prrqmwHi" target="_blank" rel="noopener" data-where="bottom"><span class="join-i"><svg width="22" height="22" viewBox="0 0 24 24" fill="#FEE500"><path d="M12 3C6.5 3 2 6.6 2 11c0 2.8 1.9 5.3 4.7 6.7l-.9 3.4c-.1.3.3.6.6.4l4-2.7c.5.1 1 .1 1.6.1 5.5 0 10-3.6 10-8S17.5 3 12 3z"/></svg></span><span class="join-b"><span class="join-t">널스브릿지 카톡방에서 매일 받아보기</span><span class="join-s">방문간호 구인 현황과 교육·창업 정보를 매일 아침 보내 드려요</span></span><span class="join-a">›</span></a>
   <footer>방문간호를 처음 준비하신다면 → <a href="https://www.wellcarestation.com/blog/staff/visiting-nurse-career-start?utm_source=nursebridge_jobs&amp;utm_medium=referral&amp;utm_campaign=jobs_digest">방문간호사 되는 법</a><br>널스브릿지 · 웰케어통합간호센터</footer>
-</div>
+</main>
 <script>
 const DATA=[{"n":1,"r":"서울","a":"서울 송파구","o":"한마음장기요양센터","t":"[한마음장기요양센터] 송파구 방문간호사 선생님 모집","j":"계약직","c":"경력무관","d":"2027-01-16T14:59:00.000Z","s":"널스링크","u":"https://nurse-link.co.kr/jobs/39346"},{"n":1,"r":"부산","a":"부산 북구","o":"빛하늘의원","t":"[빛하늘의원] 부산 북구 빛하늘의원에서 [가정간호간호사] 모집합니다.","j":"계약직","c":"1~3년","d":"2027-01-15T14:59:00.000Z","s":"널스링크","u":"https://nurse-link.co.kr/jobs/39137"},{"n":1,"r":"서울","a":"서울 중랑구","o":"늘곁에간호재가복지센터","t":"[늘곁에간호재가복지센터] 중랑구 면목동 방문간호사 모집","j":"파트타임","c":"1~3년","d":"2027-01-15T14:59:00.000Z","s":"널스링크","u":"https://nurse-link.co.kr/jobs/39013"},{"n":1,"r":"경기","a":"경기 용인시","o":"수지본튼튼의원","t":"[수지본튼튼의원] 재택의료센터에서 근무할 간호사를 채용합니다.","j":"계약직","c":"경력","d":"2027-01-14T14:59:00.000Z","s":"널스링크","u":"https://nurse-link.co.kr/jobs/38858"},{"n":1,"r":"충청","a":"충남 아산시","o":"아산충무병원","t":"[아산충무병원]  출장검진팀 간호사 모집","j":"정규직","c":"4~6년","d":"2027-01-14T14:59:00.000Z","s":"널스링크","u":"https://nurse-link.co.kr/jobs/38841"},{"n":1,"r":"서울","a":"서울 송파구","o":"한마음장기요양센터","t":"[한마음장기요양센터] [잠실] 함께 오래 근무하실 방문간호센터장님을 모십니다.","j":"정규직","c":"1~3년","d":"2027-01-14T14:59:00.000Z","s":"널스링크","u":"https://nurse-link.co.kr/jobs/38787"},{"n":1,"r":"전라","a":"전남광주통합특별시 목포시","o":"안심파라메딕의원","t":"[안심파라메딕의원] 방문 검진 업무 채용","j":"파트타임","c":"1~3년","d":"2027-01-13T14:59:00.000Z","s":"널스링크","u":"https://nurse-link.co.kr/jobs/38620"},{"n":1,"r":"경상","a":"경남 고성군","o":"(의)수영의료재단","t":"[(의)수영의료재단] 고성제일요양병원 가정 전문간호사 모집합니다.","j":"정규직","c":"1~3년","d":"2027-01-13T14:59:00.000Z","s":"널스링크","u":"https://nurse-link.co.kr/jobs/38513"},{"n":1,"r":"경상","a":"경남 사천시","o":"하나병원","t":"[하나병원] 가정간호사 모집","j":"정규직","c":"경력무관","d":"2027-01-10T14:59:00.000Z","s":"널스링크","u":"https://nurse-link.co.kr/jobs/38314"},{"n":1,"r":"경상","a":"경남 창원시","o":"의료법인창아의료재단","t":"[의료법인창아의료재단] 창원 푸른요양병원 가정전문간호사 모집","j":"정규직","c":"경력무관","d":"2027-02-08T14:59:00.000Z","s":"널스링크","u":"https://nurse-link.co.kr/jobs/38281"},{"n":1,"r":"충청","a":"충북 청주시","o":"(의)남궁의료재단","t":"[(의)남궁의료재단] 남궁요양병원에서 가정전문간호사님을 모십니다.","j":"정규직","c":"경력무관","d":"2026-12-31T15:59:00.000Z","s":"널스링크","u":"https://nurse-link.co.kr/jobs/32419"},{"n":1,"r":"부산","a":"부산 금정구","o":"민들레 돌봄의원","t":"[민들레 돌봄의원] 재택의료 방문간호사 채용 공고","j":"정규직","c":"경력무관","d":"2027-01-09T14:59:00.000Z","s":"널스링크","u":"https://nurse-link.co.kr/jobs/38120"},{"n":1,"r":"대구","a":"대구 남구","o":"비지팅엔젤스 대구남구지점","t":"[비지팅엔젤스 대구남구지점] 방문간호사를 찾아요","j":"파트타임","c":"경력","d":"2027-01-07T14:59:00.000Z","s":"널스링크","u":"https://nurse-link.co.kr/jobs/37874"},{"n":1,"r":"부산","a":"부산 동래구","o":"행복드림재가방문간호요양센터","t":"[행복드림재가방문간호요양센터] 함께 근무할 방문간호사 모집합니다.","j":"파트타임","c":"4~6년","d":"2027-01-07T14:59:00.000Z","s":"널스링크","u":"https://nurse-link.co.kr/jobs/37865"},{"n":1,"r":"서울","a":"서울 송파구","o":"바이탈에어코리아(주)","t":"[바이탈에어코리아(주)] [주간 근무] 호흡기 치료 방문간호사","j":"정규직","c":"1~3년","d":"2027-01-07T14:59:00.000Z","s":"널스링크","u":"https://nurse-link.co.kr/jobs/37783"},{"n":1,"r":"부산","a":"부산 동래구","o":"에스더방문요양간호센터","t":"[에스더방문요양간호센터] [양산 어곡동 지역] 금,토요일 근골격계재활 방문간호사 모집","j":"파트타임","c":"경력무관","d":"2026-12-31T14:59:00.000Z","s":"널스링크","u":"https://nurse-link.co.kr/jobs/37641"},{"n":1,"r":"경기","a":"경기 수원시","o":"홈닥터예방의학과의원","t":"[홈닥터예방의학과의원] [수원·용인] 재택의료센터 방문간호사 모집","j":"계약직","c":"1~3년","d":"2027-01-04T14:59:00.000Z","s":"널스링크","u":"https://nurse-link.co.kr/jobs/37458"},{"n":1,"r":"경상","a":"경남 진주시","o":"진주비타민의원","t":"[진주비타민의원]  가정전문간호사선생님을 모십니다","j":"정규직","c":"경력무관","d":"2027-01-03T14:59:00.000Z","s":"널스링크","u":"https://nurse-link.co.kr/jobs/37411"},{"n":1,"r":"경기","a":"경기 고양시","o":"소망의원","t":"[소망의원] 가정전문간호사 채용 (정규직)","j":"정규직","c":"경력무관","d":"2027-01-03T14:59:00.000Z","s":"널스링크","u":"https://nurse-link.co.kr/jobs/37358"},{"n":1,"r":"경기","a":"경기 평택시","o":"성심중앙병원","t":"[성심중앙병원] 가정전문간호사로 함께해요","j":"정규직","c":"경력무관","d":"2026-12-31T14:59:00.000Z","s":"널스링크","u":"https://nurse-link.co.kr/jobs/36620"},{"n":1,"r":"광주","a":"전남광주통합특별시 북구","o":"첨단가족연합의원","t":"[첨단가족연합의원] 재택의료사업 방문간호사 구인합니다(방문간호경력우대)","j":"정규직","c":"1~3년","d":"2026-12-27T14:59:00.000Z","s":"널스링크","u":"https://nurse-link.co.kr/jobs/36204"},{"n":1,"r":"충청","a":"충남 천안시","o":"해맑은한의원","t":"[해맑은한의원] (방문간호, 재택간호) 천안 동남구 지역 방문간호사 모집","j":"파트타임","c":"경력무관","d":"2026-12-24T14:59:00.000Z","s":"널스링크","u":"https://nurse-link.co.kr/jobs/35684"},{"n":1,"r":"서울","a":"서울 송파구","o":"바이탈에어코리아(주)","t":"[바이탈에어코리아(주)] [주간 근무] 홈헬스케어 방문간호사","j":"정규직","c":"1~3년","d":"2026-12-23T14:59:00.000Z","s":"널스링크","u":"https://nurse-link.co.kr/jobs/35554"},{"n":1,"r":"충청","a":"충남 홍성군","o":"내포연합의원","t":"[내포연합의원] 간호사(장기요양 재택의료센터 방문 간호사) 알바 구함","j":"계약직","c":"1~3년","d":"2026-12-23T14:59:00.000Z","s":"널스링크","u":"https://nurse-link.co.kr/jobs/35418"},{"n":1,"r":"대전","a":"대전 서구","o":"(의)지덕사의료재단","t":"[(의)지덕사의료재단] 양녕요양병원 전문 가정간호사 채용","j":"정규직","c":"경력무관","d":"2027-01-18T14:59:00.000Z","s":"널스링크","u":"https://nurse-link.co.kr/jobs/35053"},{"n":0,"r":"부산","a":"부산 남구","o":"달명케어재활간호요양센터기장점","t":"[달명케어재활간호요양센터기장점] 방문간호사 채용(부산, 경남)","j":"파트타임","c":"1~3년","d":"2027-01-01T14:59:00.000Z","s":"널스링크","u":"https://nurse-link.co.kr/jobs/32466"},{"n":0,"r":"부산","a":"부산 북구","o":"정샘간호재가센터","t":"[정샘간호재가센터] 방문간호센터 방문간호사 모집","j":"파트타임","c":"1~3년","d":"2026-12-25T14:59:00.000Z","s":"널스링크","u":"https://nurse-link.co.kr/jobs/31523"}];
 const state={q:"",r:new Set(),j:new Set(),c:new Set(),sort:"new"};
 const count=(k)=>DATA.reduce((m,x)=>(x[k]&&(m[x[k]]=(m[x[k]]||0)+1),m),{});
+const h=(s)=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 function chips(id,key,label){
   const el=document.getElementById(id),c=count(key);
   const keys=Object.keys(c).sort((a,b)=>c[b]-c[a]);
   if(keys.length<2){el.remove();return}
-  el.innerHTML='<button class="chip" data-all aria-pressed="true">'+label+' 전체</button>'+keys.map(k=>'<button class="chip" data-v="'+k.replace(/"/g,"&quot;")+'" aria-pressed="false">'+k+' '+c[k]+'</button>').join("");
+  el.innerHTML='<button class="chip" data-all aria-pressed="true">'+label+' 전체</button>'+keys.map(k=>'<button class="chip" data-v="'+h(k)+'" aria-pressed="false">'+h(k)+'<small>'+c[k]+'</small></button>').join("");
   el.addEventListener("click",e=>{const b=e.target.closest(".chip");if(!b)return;const s=state[key];
     if(b.hasAttribute("data-all"))s.clear();else{const v=b.dataset.v;s.has(v)?s.delete(v):s.add(v)}
     el.querySelectorAll(".chip").forEach(x=>x.setAttribute("aria-pressed",x.hasAttribute("data-all")?String(!s.size):String(s.has(x.dataset.v))));render()});
 }
-const md=(iso)=>{if(!iso)return"상시";const d=new Date(iso);return(d.toLocaleDateString("ko-KR",{month:"numeric",day:"numeric",timeZone:"Asia/Seoul"}).replace(/\. /g,"/").replace(/\.$/,""))+" 마감"};
-const h=(s)=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+// 한국 날짜 기준으로 남은 날수를 센다.
+const kday=(d)=>{const p=new Intl.DateTimeFormat("en-CA",{timeZone:"Asia/Seoul"}).format(d);return Date.parse(p)/864e5};
+const TODAY=kday(new Date());
+const left=(iso)=>iso?kday(new Date(iso))-TODAY:null;
+const md=(iso)=>new Date(iso).toLocaleDateString("ko-KR",{month:"numeric",day:"numeric",timeZone:"Asia/Seoul"}).replace(/\. /g,"/").replace(/\.$/,"");
+const dday=(iso)=>{const n=left(iso);if(n===null)return'<span class="dday">상시</span>';return'<span class="dday'+(n<=7?' soon':'')+'" title="'+md(iso)+' 마감">'+(n<=0?'오늘 마감':'D-'+n)+'</span>'};
+document.getElementById("soon").textContent=DATA.filter(x=>{const n=left(x.d);return n!==null&&n>=0&&n<=7}).length;
 function render(){
   const q=state.q.trim().toLowerCase();
   let rows=DATA.filter(x=>(!state.r.size||state.r.has(x.r))&&(!state.j.size||state.j.has(x.j))&&(!state.c.size||state.c.has(x.c))&&(!q||(x.o+x.t+x.a+x.r).toLowerCase().includes(q)));
   const dl=(x)=>x.d||"9999";
   rows.sort(state.sort==="deadline"?(a,b)=>dl(a).localeCompare(dl(b)):state.sort==="region"?(a,b)=>a.r.localeCompare(b.r,"ko")||dl(a).localeCompare(dl(b)):(a,b)=>b.n-a.n||dl(a).localeCompare(dl(b)));
-  document.getElementById("count").textContent=rows.length+"건"+(rows.length!==DATA.length?" / 전체 "+DATA.length+"건":"");
-  document.getElementById("list").innerHTML=rows.length?rows.map(x=>'<a class="card" href="'+h(x.u)+'" target="_blank" rel="noopener"><div class="t">'+(x.n?'<span class="new">NEW</span>':'')+h(x.t)+'</div><div class="tags"><span>📍 '+h(x.a||x.r)+'</span>'+(x.j?'<span>'+h(x.j)+'</span>':'')+(x.c?'<span>'+h(x.c)+'</span>':'')+'<span class="dl">'+md(x.d)+'</span><span>'+h(x.s)+'</span></div></a>').join(""):'<p class="empty">조건에 맞는 공고가 없습니다.</p>';
+  document.getElementById("count").innerHTML="<b>"+rows.length+"건</b>"+(rows.length!==DATA.length?" / 전체 "+DATA.length+"건":"");
+  // 제목 앞의 [기관명] 은 위 줄에 따로 보여 주므로 뺀다.
+  const tt=(x)=>{const p="["+x.o+"]";return(x.t.startsWith(p)?x.t.slice(p.length):x.t).trim()};
+  document.getElementById("list").innerHTML=rows.length?rows.map(x=>'<a class="card" href="'+h(x.u)+'" target="_blank" rel="noopener"><div class="org">'+(x.n?'<span class="badge">NEW</span>':'')+h(x.o)+'</div><div class="t">'+h(tt(x))+'</div>'+dday(x.d)+'<div class="tags"><span class="tag loc">📍 '+h(x.a||x.r)+'</span>'+(x.j?'<span class="tag">'+h(x.j)+'</span>':'')+(x.c?'<span class="tag">'+h(x.c)+'</span>':'')+(x.d?'<span class="tag">'+md(x.d)+' 마감</span>':'')+'<span class="tag src">'+h(x.s)+'</span></div></a>').join(""):'<p class="empty">조건에 맞는 공고가 없습니다.</p>';
 }
 chips("f-r","r","지역");chips("f-j","j","근무형태");chips("f-c","c","경력");
 document.getElementById("q").addEventListener("input",e=>{state.q=e.target.value;render()});
 document.getElementById("sort").addEventListener("change",e=>{state.sort=e.target.value;render()});
+const bar=document.getElementById("bar");new IntersectionObserver(([e])=>bar.classList.toggle("stuck",e.intersectionRatio<1),{threshold:[1],rootMargin:"-1px 0px 0px 0px"}).observe(bar);
 render();
 </script>
 </body>
